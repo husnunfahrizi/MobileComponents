@@ -1,4 +1,4 @@
-package com.dhendra.todoappstorage;
+package com.informatika.mobilecomponenthusnun;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.dhendra.todoappstorage", appContext.getPackageName());
+        assertEquals("com.informatika.mobilecomponenthusnun", appContext.getPackageName());
     }
 }
